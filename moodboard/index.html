@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modesto Group – website mood board</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=schibsted-grotesk:400,500,600,700,800|source-serif-4:400,600|ibm-plex-sans:400,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F4F6F5; --surface:#fff; --ink:#142028; --muted:#55626B; --line:#D9DFDC;
+    --bar:#3E6E73; --critical:#D9452B; --deep:#0F2A33;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  header.top{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+  h1{font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.025em;margin:0 0 16px;font-weight:800}
+  h2{font-size:32px;letter-spacing:-.015em;margin:0 0 8px;line-height:1.15}
+  h3{font-size:19px;margin:0 0 6px}
+  p{margin:0 0 12px;max-width:68ch}
+  .lede{font-size:21px;color:var(--muted);max-width:60ch}
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  .intro{color:var(--muted);margin-bottom:32px}
+  .grid{display:grid;gap:20px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:24px}
+  .brief dl{display:grid;grid-template-columns:150px 1fr;gap:10px 20px;margin:0}
+  .brief dt{font-weight:600}
+  .brief dd{margin:0;color:var(--muted)}
+  ol.practices{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:0 40px}
+  ol.practices li{padding:16px 0;border-top:1px solid var(--line)}
+  ol.practices strong{display:block}
+  ol.practices span{color:var(--muted);font-size:15.5px}
+  .ref a{color:var(--ink);font-weight:700;font-size:19px;text-decoration-thickness:1px;text-underline-offset:3px}
+  .ref .take{margin-top:10px;font-size:15.5px}
+  .ref .take b{color:var(--bar)}
+  .dir{border-radius:6px;overflow:hidden;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column}
+  .dir .face{height:230px;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+  .dir .body{padding:22px 24px}
+  .dir .sw{display:flex;gap:6px;margin-top:12px}
+  .dir .sw i{width:32px;height:32px;border-radius:4px;border:1px solid rgba(0,0,0,.08)}
+  .chosen{outline:3px solid var(--critical);outline-offset:-3px}
+  .tag{display:inline-block;font-size:13.5px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--critical);color:#fff;margin-bottom:10px}
+  .faceA{background:var(--paper)}
+  .faceB{background:#101C2E;color:#EDE7DA;font-family:"Source Serif 4",serif}
+  .faceC{background:#fff;color:#0A2540;font-family:"IBM Plex Sans",sans-serif}
+  .mini-gantt{display:grid;gap:7px}
+  .mini-gantt i{display:block;height:9px;border-radius:2px;background:var(--bar)}
+  .mini-gantt i.c{background:var(--critical)}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+  .swatch{border-radius:6px;border:1px solid var(--line);overflow:hidden;background:var(--surface)}
+  .swatch .chip{height:96px}
+  .swatch div:last-child{padding:12px 14px;font-size:14.5px}
+  .swatch b{display:block;font-size:15.5px}
+  .type-spec .big{font-size:56px;font-weight:800;letter-spacing:-.025em;line-height:1.02;margin-bottom:14px}
+  .type-spec .scale div{display:flex;align-items:baseline;gap:18px;border-top:1px solid var(--line);padding:10px 0}
+  .type-spec .scale small{width:110px;flex:none;color:var(--muted);font-size:13.5px}
+  .map{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .map .panel h3{color:var(--bar)}
+  .map ul{margin:0;padding-left:18px;color:var(--muted);font-size:15.5px}
+  .q li{margin-bottom:8px}
+  footer{padding:40px 0 80px;color:var(--muted);font-size:14.5px}
+  @media (max-width:640px){.brief dl{grid-template-columns:1fr}.brief dd{margin-bottom:8px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p style="color:var(--muted);margin-bottom:24px">Website mood board · first version · December 2026</p>
+    <h1>Modesto Group</h1>
+    <p class="lede">A mood board for the first version of modestogroup.com. It sets out what the site needs to do, what good consultancy websites have in common, three visual directions, and the direction used in version one.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="brief">
+  <h2>The brief</h2>
+  <p class="intro">Based on the company registration (CVR) and the founder's LinkedIn profile.</p>
+  <div class="panel">
+    <dl>
+      <dt>Company</dt><dd>Modesto Group ApS, CVR 46672321, Aarhus. Management consultancy (NACE 70.20), founded August 2026.</dd>
+      <dt>What we sell</dt><dd>For now, two areas: (1) project management, planning and project controls; (2) business intelligence and data engineering. Products will come later, so the site has to grow with the offer.</dd>
+      <dt>Proof</dt><dd>Built the project planning setup for the PMO at Novo Nordisk's M1 facility in Kalundborg from scratch: MS Project schedule structures and Power BI reporting that are now the PMO standard. Team lead for three planners. MSc in Product Development and Innovation (SDU).</dd>
+      <dt>Who visits</dt><dd>Project directors, PMO leads and site managers at pharma companies and other regulated or asset-heavy industries, along with procurement teams checking suppliers.</dd>
+      <dt>Main job</dt><dd>Show in five seconds that we're credible, then make it easy to book a 30-minute call.</dd>
+      <dt>Tone</dt><dd>Calm, exact and practical. Engineering credibility without corporate filler. English only.</dd>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <h2>What good consultancy websites do</h2>
+  <p class="intro">Patterns that come up again and again on strong B2B and consultancy sites, adapted to a one-person firm that's growing.</p>
+  <ol class="practices">
+    <li><strong>Say what you do in one sentence, above the fold</strong><span>Visitors decide within seconds. Use plain words like "planning", "project controls" and "Power BI" rather than abstract claims.</span></li>
+    <li><strong>One main call to action, repeated</strong><span>"Book a 30-minute call" in the header, the hero and the end of the page. A second, softer option ("See what we do") is enough.</span></li>
+    <li><strong>Show proof early</strong><span>Specific results beat adjectives. "Built the PMO planning standard at a Novo Nordisk facility" does more than "experienced consultants".</span></li>
+    <li><strong>Show the founder</strong><span>People buy small consultancies because of the person. A real photo, a short bio and a LinkedIn link build trust faster than stock images.</span></li>
+    <li><strong>Describe services by outcome</strong><span>Say what the client gets (a baselined schedule, a reporting dashboard, trained planners), not only the activity.</span></li>
+    <li><strong>Explain how an engagement works</strong><span>A short step-by-step process makes it less risky to get in touch: talk, assess, build, hand over.</span></li>
+    <li><strong>Make booking take no effort</strong><span>An embedded Microsoft Bookings calendar removes the email back-and-forth. Keep a plain email link as a fallback.</span></li>
+    <li><strong>Fast, accessible and mobile-first</strong><span>A static site on GitHub Pages loads instantly. Readable contrast, keyboard focus and sensible headings help both people and search engines.</span></li>
+    <li><strong>Earn the GDPR-friendly badge</strong><span>No trackers, no cookies, fonts from an EU provider: you don't need a cookie banner. Add privacy-friendly analytics later if you need them.</span></li>
+    <li><strong>Meet Danish legal requirements</strong><span>A business website must show the company name, address, CVR number and email address. These go in the footer.</span></li>
+    <li><strong>Leave room to grow</strong><span>The services section is built so new offers or products can be added as blocks, without redesigning the page.</span></li>
+    <li><strong>Basic SEO from day one</strong><span>Proper title and description, Open Graph tags for LinkedIn sharing, structured data, sitemap.xml and a custom domain.</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2>References</h2>
+  <p class="intro">Sites worth studying, and the one thing to take from each. These notes are from my general knowledge of the sites; open them to see the current versions.</p>
+  <div class="grid g3">
+    <div class="panel ref"><a href="https://www.implementconsultinggroup.com" target="_blank" rel="noopener">Implement Consulting Group</a><p class="take"><b>Take:</b> Large, confident typography and a human, people-first tone. A Danish consultancy that feels warm without losing seriousness.</p></div>
+    <div class="panel ref"><a href="https://www.valcon.com" target="_blank" rel="noopener">Valcon</a><p class="take"><b>Take:</b> Operations consulting explained through concrete services and industries. A clear route from problem to service.</p></div>
+    <div class="panel ref"><a href="https://www.nne.com" target="_blank" rel="noopener">NNE</a><p class="take"><b>Take:</b> Pharma engineering credibility. Speaks the language of facilities, GMP and qualification, which is exactly the audience we're targeting.</p></div>
+    <div class="panel ref"><a href="https://www.mckinsey.com" target="_blank" rel="noopener">McKinsey &amp; Company</a><p class="take"><b>Take:</b> Authority built through restraint: lots of white space, one strong accent, and insights as proof of expertise. A blog or insights section later on.</p></div>
+    <div class="panel ref"><a href="https://linear.app" target="_blank" rel="noopener">Linear</a><p class="take"><b>Take:</b> Precision as an aesthetic. Shows the product (here: a schedule) instead of describing it. Fine detail signals quality.</p></div>
+    <div class="panel ref"><a href="https://www.oracle.com/construction-engineering/primavera-p6/" target="_blank" rel="noopener">Primavera P6 / MS Project</a><p class="take"><b>Take:</b> Not a website to copy, but a visual vocabulary: Gantt bars, the critical path, milestone diamonds. Planners recognise it instantly.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Three directions</h2>
+  <p class="intro">Version one uses direction A. B and C are here for comparison, and either could still be chosen.</p>
+  <div class="grid g3">
+    <div class="dir chosen">
+      <div class="face faceA">
+        <div style="font-weight:800;font-size:28px;letter-spacing:-.02em;line-height:1.05">Clear plans for<br>complex projects.</div>
+        <div class="mini-gantt">
+          <i style="width:30%"></i><i style="width:45%;margin-left:20%"></i><i class="c" style="width:40%;margin-left:35%"></i><i class="c" style="width:35%;margin-left:62%"></i>
+        </div>
+      </div>
+      <div class="body">
+        <span class="tag">Used in version 1</span>
+        <h3>A · Critical path</h3>
+        <p style="font-size:15.5px;color:var(--muted)">Light and exact, built on a planner's own visual language. The hero is a live Gantt chart; the accent colour is reserved for the critical path, just like in MS Project.</p>
+        <div class="sw"><i style="background:#F4F6F5"></i><i style="background:#142028"></i><i style="background:#3E6E73"></i><i style="background:#D9452B"></i><i style="background:#0F2A33"></i></div>
+      </div>
+    </div>
+    <div class="dir">
+      <div class="face faceB">
+        <div style="font-size:30px;line-height:1.1">Trusted counsel for<br>regulated industries</div>
+        <div style="font-size:13px;opacity:.7">Est. 2026 · Aarhus</div>
+      </div>
+      <div class="body">
+        <h3>B · Nordic boardroom</h3>
+        <p style="font-size:15.5px;color:var(--muted)">Dark navy, serif headlines, full-width photography. Feels established and premium, but more conventional, and it needs good photos to work.</p>
+        <div class="sw"><i style="background:#101C2E"></i><i style="background:#EDE7DA"></i><i style="background:#8A7A5C"></i><i style="background:#3B4C63"></i></div>
+      </div>
+    </div>
+    <div class="dir">
+      <div class="face faceC">
+        <div style="font-size:28px;font-weight:600;line-height:1.1">Planning and data<br>for life science.</div>
+        <div style="display:flex;gap:8px"><span style="width:44px;height:44px;border-radius:50%;background:#E6F0FF"></span><span style="width:44px;height:44px;border-radius:50%;background:#0057FF"></span></div>
+      </div>
+      <div class="body">
+        <h3>C · Lab precision</h3>
+        <p style="font-size:15.5px;color:var(--muted)">Clinical white and pharma blue. Feels at home in the industry, but looks like many pharma suppliers and makes it harder to expand beyond pharma.</p>
+        <div class="sw"><i style="background:#fff"></i><i style="background:#0A2540"></i><i style="background:#0057FF"></i><i style="background:#E6F0FF"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Direction A: the system</h2>
+  <p class="intro">The memorable element is the Gantt chart in the hero. Everything else stays calm and disciplined, and the red is only used where something is truly critical.</p>
+  <div class="swatches">
+    <div class="swatch"><div class="chip" style="background:#F4F6F5"></div><div><b>Paper</b>#F4F6F5 · background</div></div>
+    <div class="swatch"><div class="chip" style="background:#142028"></div><div><b>Ink</b>#142028 · text</div></div>
+    <div class="swatch"><div class="chip" style="background:#3E6E73"></div><div><b>Task</b>#3E6E73 · bars, links</div></div>
+    <div class="swatch"><div class="chip" style="background:#D9452B"></div><div><b>Critical path</b>#D9452B · accent, sparingly</div></div>
+    <div class="swatch"><div class="chip" style="background:#0F2A33"></div><div><b>Deep</b>#0F2A33 · booking section</div></div>
+    <div class="swatch"><div class="chip" style="background:#D9DFDC"></div><div><b>Grid</b>#D9DFDC · lines</div></div>
+  </div>
+  <div class="panel type-spec" style="margin-top:24px">
+    <div class="big">Schibsted Grotesk</div>
+    <p style="color:var(--muted)">One typeface throughout. It's a Scandinavian grotesk, originally designed for a Nordic news publisher: sturdy, legible and a little warmer than the usual Inter or Helvetica. Served by Bunny Fonts (EU-hosted, no tracking).</p>
+    <div class="scale">
+      <div><small>Display 72/800</small><span style="font-size:40px;font-weight:800;letter-spacing:-.02em">Clear plans</span></div>
+      <div><small>Heading 32/700</small><span style="font-size:28px;font-weight:700">Project planning and controls</span></div>
+      <div><small>Body 18/400</small><span>We build schedules people trust and reporting that management reads.</span></div>
+      <div><small>Data 14/500</small><span style="font-size:14px;font-weight:500;font-variant-numeric:tabular-nums">Q3 2027 · Detailed design · 14 wks</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Site map for version one</h2>
+  <p class="intro">A single page to begin with, which suits a new company: one strong story, fast to read and easy to maintain. Separate pages per service can be added once there's more content.</p>
+  <div class="map">
+    <div class="panel"><h3>Hero</h3><ul><li>One-sentence proposition</li><li>Book a call + See services</li><li>Animated Gantt chart</li></ul></div>
+    <div class="panel"><h3>Proof</h3><ul><li>Novo Nordisk M1 PMO setup</li><li>MS Project + Power BI standard</li><li>Team lead, 3 planners</li></ul></div>
+    <div class="panel"><h3>Services</h3><ul><li>Project planning &amp; controls</li><li>PMO reporting &amp; BI</li><li>Data engineering</li></ul></div>
+    <div class="panel"><h3>How we work</h3><ul><li>Talk → Assess → Build → Hand over</li><li>Three principles</li></ul></div>
+    <div class="panel"><h3>About</h3><ul><li>Founder bio + photo</li><li>Background, LinkedIn</li></ul></div>
+    <div class="panel"><h3>Book a meeting</h3><ul><li>Microsoft Bookings embed</li><li>Footer: CVR, address, email</li></ul></div>
+  </div>
+</section>
+
+<section class="q">
+  <h2>Open questions for later</h2>
+  <ul>
+    <li>A professional founder photo (biggest single trust boost).</li>
+    <li>Public contact email, e.g. on the modestogroup.com domain.</li>
+    <li>The Microsoft Bookings page URL (setup steps are in the README).</li>
+    <li>Confirm that naming Novo Nordisk and the M1 project is fine under your contract.</li>
+    <li>A logo. Version one uses a wordmark with a milestone diamond, which can be refined.</li>
+    <li>Products: when they're ready, they get their own section or page.</li>
+  </ul>
+</section>
+</main>
+<footer class="wrap">Mood board for Modesto Group ApS. Not linked from the public site.</footer>
+</body>
+</html>
