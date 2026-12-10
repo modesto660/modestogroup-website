@@ -1,4 +1,4 @@
-# modestogroup.com
+# modestogroup.dk
 
 Static website for Modesto Group ApS. Plain HTML, CSS and a little JavaScript: no build step, no cookies, no tracking.
 
@@ -8,7 +8,7 @@ Static website for Modesto Group ApS. Plain HTML, CSS and a little JavaScript: n
 | `styles.css` | All styling |
 | `main.js` | **Settings** (Bookings link, email) + small scripts |
 | `moodboard/` | The design mood board. Not linked from the site, hidden from search engines |
-| `CNAME` | Tells GitHub Pages to serve the site on modestogroup.com |
+| `CNAME` | Tells GitHub Pages to serve the site on modestogroup.dk |
 
 ## Things to fill in
 
@@ -16,7 +16,7 @@ Open `main.js` and set:
 
 ```js
 bookingsUrl: "https://outlook.office.com/book/…",  // your Bookings page
-email: "hello@modestogroup.com",                   // your public email
+email: "hello@modestogroup.dk",                   // your public email
 ```
 
 Until `bookingsUrl` is set, the booking section shows a "Message Mathias on LinkedIn" button instead of a calendar. The email is only shown once it's filled in.
@@ -37,15 +37,15 @@ The site embeds the page in an iframe, plus a link that opens it in a new tab as
 
 ## Publish on GitHub Pages
 
-1. Create a repository on GitHub, e.g. `modestogroup-website`, and push these files to the `main` branch.
-2. In the repository: **Settings → Pages → Source: Deploy from a branch → `main` / root**.
-3. Under **Custom domain**, enter `modestogroup.com` and tick **Enforce HTTPS** once it's available.
-4. At your domain registrar, set these DNS records:
-   - `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `CNAME` record for `www` → `<your-github-username>.github.io`
-5. DNS can take up to a day. The mood board will then be at `modestogroup.com/moodboard/`.
+The site lives at <https://github.com/modesto660/modestogroup-website> and is published from the `main` branch. Every push to `main` updates the live site within a minute or two.
 
-modestogroup.com currently serves an empty page from somewhere else. Remove the old hosting/DNS records when switching.
+The domain modestogroup.dk is registered at **Simply.com**. DNS records that point it to GitHub Pages (Simply → modestogroup.dk → DNS):
+
+- `A` records for `@` (the bare domain): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`. Remove Simply's own web-hosting `A` record (`94.231.103.124`).
+- `CNAME` record for `www` → `modesto660.github.io`
+- **Do not touch** the `MX`, `autodiscover`, `TXT` (SPF/verification) or other Microsoft 365 records. They handle email.
+
+After DNS has updated, tick **Enforce HTTPS** under the repository's **Settings → Pages**. The mood board is at `modestogroup.dk/moodboard/`.
 
 ## Preview locally
 

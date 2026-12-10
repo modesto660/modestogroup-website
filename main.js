@@ -3,7 +3,7 @@
 // ---------------------------------------------------------------
 const CONFIG = {
   // Your Microsoft Bookings page URL (see README.md, "Set up Microsoft Bookings").
-  // Example: "https://outlook.office.com/book/ModestoGroup@modestogroup.com/"
+  // Example: "https://outlook.office.com/book/ModestoGroup@modestogroup.dk/"
   bookingsUrl: "",
 
   // Public contact email shown in the footer and booking section.
