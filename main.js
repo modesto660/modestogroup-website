@@ -7,7 +7,7 @@ const CONFIG = {
   bookingsUrl: "",
 
   // Public contact email shown in the footer and booking section.
-  email: "",
+  email: "mmf@modestogroup.dk",
 };
 // ---------------------------------------------------------------
 
