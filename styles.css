@@ -254,6 +254,68 @@ nav { margin-left: auto; }
 .book-fallback .btn-light:hover { background: var(--bar); border-color: var(--bar); }
 .book-open { padding: 14px 20px; border-top: 1px solid var(--line); font-size: 15px; }
 
+/* Sepla – product section, with the product's own blue accent */
+.sepla {
+  --sepla: #1E50C8;
+  --sepla-tint: #EEF2FB;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  padding: 112px 0;
+}
+.sepla-brand { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+.sepla-word { font-family: "Space Grotesk", var(--font); font-weight: 700; font-size: 34px; letter-spacing: -0.02em; color: var(--sepla); line-height: 1; }
+.sepla-by { color: var(--muted); font-size: 15.5px; }
+.sepla-status {
+  align-self: center; font-size: 13.5px; font-weight: 600; color: var(--sepla);
+  background: var(--sepla-tint); padding: 3px 10px; border-radius: 99px;
+}
+.sepla-hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; align-items: center; margin-bottom: 72px; }
+.sepla h2 { font-size: clamp(34px, 4.4vw, 56px); letter-spacing: -0.03em; line-height: 1.02; margin-bottom: 24px; max-width: 14ch; }
+.sepla-lede { font-size: 19px; color: var(--muted); max-width: 34em; }
+
+.sepla-card {
+  margin: 0; background: #F7F9FC; border: 1px solid #D9DEE7; border-radius: 12px;
+  padding: 18px; display: grid; gap: 10px; font-size: 15px;
+  box-shadow: 0 24px 48px -32px rgba(30, 80, 200, .35);
+}
+.sepla-card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 600; }
+.sepla-pill { font-size: 12.5px; font-weight: 500; color: var(--muted); background: #fff; border: 1px solid #D9DEE7; border-radius: 99px; padding: 2px 10px; }
+.sepla-tile { background: #fff; border-radius: 8px; padding: 12px 14px; display: grid; gap: 2px; }
+.sepla-tile small { color: var(--muted); font-size: 13px; }
+.sepla-tile strong { font-size: 18px; font-weight: 600; }
+.sepla-late { color: #A14500; font-size: 13.5px; }
+.sepla-card figcaption { text-align: right; font-size: 12px; color: var(--muted); }
+
+.sepla-steps { list-style: none; margin: 0 0 64px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.sepla-steps li { display: flex; gap: 14px; align-items: flex-start; }
+.sepla-n {
+  flex: none; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--sepla); color: #fff; font-weight: 600; font-size: 15px;
+  display: grid; place-items: center;
+}
+.sepla-steps h3, .sepla-gets h3 { font-size: 19px; margin-bottom: 6px; }
+.sepla-steps p, .sepla-gets p { color: var(--muted); font-size: 16.5px; margin: 0; }
+
+.sepla-gets { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 56px; }
+.sepla-gets > div { background: var(--sepla-tint); border-radius: 10px; padding: 22px 24px; }
+
+.sepla-pilot {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+  border-top: 2px solid var(--ink); padding-top: 28px;
+}
+.sepla-pilot p { margin: 0; font-size: 19px; max-width: 40em; }
+.sepla-btn { background: var(--sepla); border-color: var(--sepla); }
+.sepla-btn:hover { background: #163C96; border-color: #163C96; }
+
+@media (max-width: 1020px) {
+  .sepla-hero { grid-template-columns: 1fr; gap: 40px; }
+  .sepla-steps { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 760px) {
+  .sepla { padding: 80px 0; }
+  .sepla-gets { grid-template-columns: 1fr; }
+}
+
 /* Footer */
 .site-footer { padding: 56px 0 64px; font-size: 15.5px; color: var(--muted); }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 2fr; gap: 40px; align-items: start; }
