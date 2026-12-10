@@ -53,4 +53,4 @@ Double-click `index.html`, or run `python3 -m http.server 8080` in this folder a
 
 ## Legal
 
-Danish law requires a business website to show the company name, address, CVR number and email address. Name, city and CVR are in the footer. Add the email (see above), and decide whether to show the full street address. The registered address is Sejrøgade 18, 2. tv, 8000 Aarhus C.
+Danish law requires a business website to show the company name, address, CVR number and email address. The footer shows the name, "Århus, Denmark", the CVR number and mmf@modestogroup.dk. Novo Nordisk may be mentioned by name, but their logo must not be used.
