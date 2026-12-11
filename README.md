@@ -53,4 +53,4 @@ Double-click `index.html`, or run `python3 -m http.server 8080` in this folder a
 
 ## Legal
 
-Danish law requires a business website to show the company name, address, CVR number and email address. The footer shows the name, "Århus, Denmark", the CVR number and mmf@modestogroup.dk. Novo Nordisk is named only as a client (since 2022). Never use their logo, and never describe work as built "for" Novo Nordisk or name internal projects or sites: Modesto Group owns its methods, templates and reporting.
+Danish law requires a business website to show the company name, address, CVR number and email address. The footer shows the name, "Århus, Denmark", the CVR number and mmf@modestogroup.dk. Novo Nordisk is mentioned only as "consultant at Novo Nordisk since 2022" (never as Modesto Group's client, since the contract runs through an intermediary). Never use their logo, and never describe work as built "for" Novo Nordisk or name internal projects or sites: Modesto Group owns its methods, templates and reporting.
