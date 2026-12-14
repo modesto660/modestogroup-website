@@ -10,19 +10,13 @@ Static website for Modesto Group ApS. Plain HTML, CSS and a little JavaScript: n
 | `moodboard/` | The design mood board. Not linked from the site, hidden from search engines |
 | `CNAME` | Tells GitHub Pages to serve the site on modestogroup.dk |
 
-## Things to fill in
+## Contact details and booking
 
-Open `main.js` and set:
+Email (mmf@modestogroup.dk) and phone (+45 51 14 04 20) are written directly in `index.html`: in the booking section and the footer, plus the structured data at the top. Search for the old value to change them.
 
-```js
-bookingsUrl: "https://outlook.office.com/book/…",  // your Bookings page
-email: "hello@modestogroup.dk",                   // your public email
-```
+To show a booking calendar, open `main.js` and set `bookingsUrl` to your Microsoft Bookings page. Until then, the booking section shows phone, email and LinkedIn instead.
 
-Until `bookingsUrl` is set, the booking section shows a "Message Mathias on LinkedIn" button instead of a calendar. The email is only shown once it's filled in.
-
-To add a photo: save it as `assets/mathias.jpg` (portrait, about 800×1000 px) and replace the `<span>MMF</span>` in the About section of `index.html` with
-`<img src="assets/mathias.jpg" alt="Mathias Modesto Fisker">`.
+The founder photo is `assets/mathias.jpg`.
 
 ## Set up Microsoft Bookings
 

@@ -253,6 +253,12 @@ nav { margin-left: auto; }
 .book-fallback .btn-light { background: var(--ink); color: #fff; border-color: var(--ink); }
 .book-fallback .btn-light:hover { background: var(--bar); border-color: var(--bar); }
 .book-open { padding: 14px 20px; border-top: 1px solid var(--line); font-size: 15px; }
+.contact-lines { list-style: none; margin: 0; padding: 0; width: 100%; }
+.contact-lines li { display: flex; gap: 16px; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--line); }
+.contact-lines li:last-child { border-bottom: 1px solid var(--line); }
+.contact-lines span { flex: none; width: 84px; color: var(--muted); font-size: 15px; }
+.contact-lines a { color: var(--ink); font-weight: 600; font-size: 19px; text-decoration-thickness: 1px; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.contact-lines a:hover { color: var(--bar); }
 
 /* Footer */
 .site-footer { padding: 56px 0 64px; font-size: 15.5px; color: var(--muted); }

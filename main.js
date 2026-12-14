@@ -1,13 +1,10 @@
 // ---------------------------------------------------------------
-// Site settings – edit these two values, nothing else needs to change.
+// Site settings
 // ---------------------------------------------------------------
 const CONFIG = {
   // Your Microsoft Bookings page URL (see README.md, "Set up Microsoft Bookings").
   // Example: "https://outlook.office.com/book/ModestoGroup@modestogroup.dk/"
   bookingsUrl: "",
-
-  // Public contact email shown in the footer and booking section.
-  email: "mmf@modestogroup.dk",
 };
 // ---------------------------------------------------------------
 
@@ -27,15 +24,6 @@ const CONFIG = {
     open.innerHTML = 'Calendar not loading? <a target="_blank" rel="noopener">Open the booking page in a new tab</a>.';
     open.querySelector("a").href = CONFIG.bookingsUrl;
     widget.appendChild(open);
-  }
-
-  // Email
-  if (CONFIG.email) {
-    document.querySelectorAll("[data-email]").forEach((a) => {
-      a.href = "mailto:" + CONFIG.email;
-      a.textContent = CONFIG.email;
-    });
-    document.querySelectorAll("[data-email-wrap]").forEach((el) => (el.hidden = false));
   }
 
   // Footer year
